@@ -1,0 +1,16 @@
+{
+  "name": "quorum",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Quorum — 위원회 의결 대장의 성립 정족수·가결 정족수·표 산술·회피·공고 기한·결과 기재·회의록 공개를 여덟 신호로 판정하는 정적 도구 (KO/EN, 전송 0)",
+  "license": "MIT",
+  "scripts": {
+    "test": "vitest run --pool=forks",
+    "e2e": "python3 scripts/e2e_check.py",
+    "check": "python3 harness/check.py"
+  },
+  "devDependencies": {
+    "vitest": "^2.1.9"
+  }
+}

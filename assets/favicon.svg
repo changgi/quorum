@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Quorum">
+<rect width="64" height="64" rx="13" fill="#22304d"/>
+<circle cx="32" cy="30" r="15.5" fill="none" stroke="#f6f3e9" stroke-width="3.4"/>
+<path d="M24.5 30.5l5.4 5.4 10.4-12" stroke="#f6f3e9" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<rect x="18" y="47" width="28" height="3.4" rx="1.7" fill="#a13f26"/>
+</svg>

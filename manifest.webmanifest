@@ -1,0 +1,14 @@
+{
+  "name": "quorum",
+  "short_name": "Quorum",
+  "description": "위원회 의결 대장에서 정족수·표 산술·회피·공고·회의록 공개를 여덟 신호로 판정하고, 성립하지 않은 안건을 짚습니다.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f5f2e9",
+  "theme_color": "#22304d",
+  "lang": "ko",
+  "icons": [
+    { "src": "assets/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "assets/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
